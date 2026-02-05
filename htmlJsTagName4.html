@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TagName</title>
+</head>
+<body>
+<script>
+
+    function demo()
+    {
+    let data1=document.getElementsByTagName("p");
+    for(let i=0;i<data1.length;i++)
+    {
+    data1[i].style.color="red";
+    }
+    }
+
+</script>
+<p>one</p>
+<p>two</p>
+<p>three</p>
+<p>four</p>
+<p>five</p>
+<p>six</p>
+<button type="button" onclick="demo()">Submit</button>
+</body>
+</html>
